@@ -1,0 +1,73 @@
+// Impact figures. ONLY numbers that NWCC itself has published are seeded, each with its source.
+// Placeholders (published: false) are for figures the organization still needs to supply — they are never shown.
+import type { ImpactMetric } from "../../../types";
+
+type Seed = Omit<ImpactMetric, "id">;
+
+export const impact: Seed[] = [
+  {
+    slug: "students-recognized-2025-26",
+    label: "Students recognized for volunteer service",
+    value: "20",
+    caption: "3 Gold, 5 Silver and 12 Bronze awards through National Service Honor in the 2025–26 season.",
+    source: "NWCC 2026–27 season announcement, September 14, 2026",
+    as_of: "2025–26 season",
+    verified: false,
+    sort_order: 10,
+    published: true,
+    needs_review: false,
+    review_note: "Published by NWCC in its own announcement. An administrator should tick 'verified' after confirming against service records.",
+  },
+  {
+    slug: "final-concert-raised-2025",
+    label: "Raised for Cocoon House at the 2025 final concert",
+    value: "$611",
+    caption: "Donated during the June 7, 2025 fundraising concert; later gifts were added to the total.",
+    source: "NWCC announcement, June 13, 2025",
+    as_of: "June 2025",
+    verified: false,
+    sort_order: 20,
+    published: true,
+    needs_review: false,
+    review_note: "Published by NWCC. Confirm the final total delivered to Cocoon House.",
+  },
+  {
+    slug: "students-served",
+    label: "Students served each year",
+    value: "To be confirmed",
+    caption: "",
+    source: null,
+    as_of: null,
+    verified: false,
+    sort_order: 30,
+    published: false,
+    needs_review: true,
+    review_note: "NWCC has not published a figure. Enter it when a board member has verified it.",
+  },
+  {
+    slug: "community-performances-per-year",
+    label: "Community performances each year",
+    value: "To be confirmed",
+    caption: "",
+    source: null,
+    as_of: null,
+    verified: false,
+    sort_order: 40,
+    published: false,
+    needs_review: true,
+    review_note: "NWCC has not published a figure. The performance archive can supply a count once all concerts are entered.",
+  },
+  {
+    slug: "volunteer-hours",
+    label: "Volunteer service hours",
+    value: "To be confirmed",
+    caption: "",
+    source: null,
+    as_of: null,
+    verified: false,
+    sort_order: 50,
+    published: false,
+    needs_review: true,
+    review_note: "Total hours were announced to families in person but not published online.",
+  },
+];

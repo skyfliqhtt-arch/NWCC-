@@ -1,0 +1,1067 @@
+{
+  "generated": "2026-12-07",
+  "about": "Photographs and video links found on the legacy Wix pages, by page. 'in_new_site' means the migrated content already uses that image. Wix also serves site chrome, icons and thumbnails, so not every ID is a content photograph. Image URL pattern: https://static.wixstatic.com/media/<id>~mv2.<ext>. Confirm photo permissions before publishing any image that shows students.",
+  "summary": {
+    "pages": 35,
+    "distinct_images": 84,
+    "in_new_site": 7
+  },
+  "pages": {
+    "about-4.html": {
+      "images": [
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_49662b598d154cb896b5e8e267deaf8b",
+          "ext": "png",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    },
+    "about-us.html": {
+      "images": [
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_5260bbbc7e3c4546b5bef79a4a749fd2",
+          "ext": "jpg",
+          "in_new_site": true
+        }
+      ],
+      "youtube": []
+    },
+    "announcements.html": {
+      "images": [
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        },
+        {
+          "id": "feb1f2_4e6710f45e654f108fc584985578a50d",
+          "ext": "jpeg",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    },
+    "contact-us.html": {
+      "images": [
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    },
+    "donation.html": {
+      "images": [
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_1753fc6ebcbb4ef28b6fb6d415bc7431",
+          "ext": "jpg",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    },
+    "gallery.html": {
+      "images": [
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_73bb8e3ba24a4ecaacf6123bf84aaf81",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_d3a168ff61ab41379f56d61ecd404938",
+          "ext": "jpg",
+          "in_new_site": true
+        },
+        {
+          "id": "16180e_1bfe517535904f57b8ee19ae078d3c9e",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_a2722b49cc034e6eb60699a2817d48f9f000",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_6369acafe5724535b92fce825c320f37",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_fcc24edc50764746b18607ec845023af",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_9274166d218c4f7b92bb3f681750e744f003",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_f43ab7ae76cb43b482db480b2500c735f000",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_2fee954188e24ac6bb9051e47d596cb5f000",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_29e7e4f35e334ada9f448258cebad13f",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_87e489c5433b4589bab0baafc2988d27",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "309288_300920b8e66945fa9512f571de222b9a",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "309288_f1f6ca11f43349078fd73d5d687ec355",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "309288_f35ac65ad5cd4a949d9b71b209592390",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "309288_730d8ebb57cc424ea157fe919dd5c329",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "309288_27d75fdb6cf5472caf0bedb1c68b685d",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "309288_799f7baaf3874258b9704c9bcc5836c7",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "309288_00fe535482b340aab5cf9fe617ba30cb",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "309288_11534dd5ac0d400fb8472fb5aae02dc2",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "309288_4cbb2f6591f5433bbd0e349b7172ba86",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "309288_5eca25ac0f7449488a43e763c8cf3499",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "309288_0143cdbc210d4a038f38f620c40a5bf4",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "309288_6622bd3c605a4f889769f76c0d15e8f8",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "309288_bd7dd5a00b5c4f7d995d1f596b05248a",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "309288_82dc197f5f5a4218831854f4f25c8d69",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "309288_2f60ba2d381c4c06974dff663673eb26",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "309288_f89013e79ba94c46982d64518a83394f",
+          "ext": "jpg",
+          "in_new_site": true
+        }
+      ],
+      "youtube": []
+    },
+    "home.html": {
+      "images": [
+        {
+          "id": "c843e8_9a6887839e6341f1a6d49f552f2a8eed",
+          "ext": "png",
+          "in_new_site": false
+        },
+        {
+          "id": "11062b_4b7c9a8e48334d5aad2fd274fddba3bc",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_00661df3e89046f19d939a8b5364bb91",
+          "ext": "jpg",
+          "in_new_site": true
+        },
+        {
+          "id": "d6d5ff_35ac8a1411eb43e38bc14618a8f76dfc",
+          "ext": "jpg",
+          "in_new_site": true
+        },
+        {
+          "id": "d6d5ff_f89a9f3dbc664074846edcb97c5cd7ab",
+          "ext": "jpg",
+          "in_new_site": true
+        }
+      ],
+      "youtube": [
+        "https://www.youtube.com/watch?v=75hxo5ZGNeQ",
+        "https://www.youtube.com/watch?v=0nBZJQbe9Zc",
+        "https://www.youtube.com/watch?v=tZ-nuU-hda8",
+        "https://www.youtube.com/watch?v=XsIbzWirF4c",
+        "https://www.youtube.com/watch?v=fEd1J6aEdUs",
+        "https://www.youtube.com/watch?v=QzOqyqnc-RA",
+        "https://www.youtube.com/watch?v=HyxlzcYmM5Y",
+        "https://www.youtube.com/watch?v=OuAMlz4Emrc"
+      ]
+    },
+    "key-dates.html": {
+      "images": [
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    },
+    "newsletter-nov-2025.html": {
+      "images": [
+        {
+          "id": "11062b_4b7c9a8e48334d5aad2fd274fddba3bc",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_f38084dffb2d4d06b4e4e86dd4d60802",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_5af4ac3e95b64a3383b71049d6500c0d",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_1753fc6ebcbb4ef28b6fb6d415bc7431",
+          "ext": "jpg",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    },
+    "posts/p1.html": {
+      "images": [
+        {
+          "id": "feb1f2_4e6710f45e654f108fc584985578a50d",
+          "ext": "jpeg",
+          "in_new_site": false
+        },
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_0229ffc421544892956ca02985dc823a",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_dfa023b2b08641a58ed2d47a6f6764c6",
+          "ext": "jpg",
+          "in_new_site": true
+        },
+        {
+          "id": "d6d5ff_b41d4245596345e780f47cd5d3db2bea",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_72d17de1f1704a508a20fcdbbf6660f4",
+          "ext": "jpg",
+          "in_new_site": false
+        }
+      ],
+      "youtube": [
+        "https://www.youtube.com/watch?v=fEd1J6aEdUs",
+        "https://www.youtube.com/watch?v=HyxlzcYmM5Y"
+      ]
+    },
+    "posts/p10.html": {
+      "images": [
+        {
+          "id": "feb1f2_4e6710f45e654f108fc584985578a50d",
+          "ext": "jpeg",
+          "in_new_site": false
+        },
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    },
+    "posts/p11.html": {
+      "images": [
+        {
+          "id": "feb1f2_4e6710f45e654f108fc584985578a50d",
+          "ext": "jpeg",
+          "in_new_site": false
+        },
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    },
+    "posts/p12.html": {
+      "images": [
+        {
+          "id": "feb1f2_4e6710f45e654f108fc584985578a50d",
+          "ext": "jpeg",
+          "in_new_site": false
+        },
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        }
+      ],
+      "youtube": [
+        "https://www.youtube.com/watch?v=75hxo5ZGNeQ",
+        "https://www.youtube.com/watch?v=0nBZJQbe9Zc",
+        "https://www.youtube.com/watch?v=tZ-nuU-hda8",
+        "https://www.youtube.com/watch?v=XsIbzWirF4c",
+        "https://www.youtube.com/watch?v=fEd1J6aEdUs",
+        "https://www.youtube.com/watch?v=QzOqyqnc-RA"
+      ]
+    },
+    "posts/p13.html": {
+      "images": [
+        {
+          "id": "feb1f2_4e6710f45e654f108fc584985578a50d",
+          "ext": "jpeg",
+          "in_new_site": false
+        },
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        }
+      ],
+      "youtube": [
+        "https://www.youtube.com/watch?v=OuAMlz4Emrc"
+      ]
+    },
+    "posts/p14.html": {
+      "images": [
+        {
+          "id": "feb1f2_4e6710f45e654f108fc584985578a50d",
+          "ext": "jpeg",
+          "in_new_site": false
+        },
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    },
+    "posts/p2.html": {
+      "images": [
+        {
+          "id": "feb1f2_4e6710f45e654f108fc584985578a50d",
+          "ext": "jpeg",
+          "in_new_site": false
+        },
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        },
+        {
+          "id": "c27dcd_d2c49184ec5a40869d77366e078b5b01",
+          "ext": "png",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    },
+    "posts/p3.html": {
+      "images": [
+        {
+          "id": "feb1f2_4e6710f45e654f108fc584985578a50d",
+          "ext": "jpeg",
+          "in_new_site": false
+        },
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_49662b598d154cb896b5e8e267deaf8b",
+          "ext": "png",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    },
+    "posts/p4.html": {
+      "images": [
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    },
+    "posts/p5.html": {
+      "images": [
+        {
+          "id": "feb1f2_4e6710f45e654f108fc584985578a50d",
+          "ext": "jpeg",
+          "in_new_site": false
+        },
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    },
+    "posts/p6.html": {
+      "images": [
+        {
+          "id": "feb1f2_4e6710f45e654f108fc584985578a50d",
+          "ext": "jpeg",
+          "in_new_site": false
+        },
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    },
+    "posts/p7.html": {
+      "images": [
+        {
+          "id": "feb1f2_4e6710f45e654f108fc584985578a50d",
+          "ext": "jpeg",
+          "in_new_site": false
+        },
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    },
+    "posts/p8.html": {
+      "images": [
+        {
+          "id": "feb1f2_4e6710f45e654f108fc584985578a50d",
+          "ext": "jpeg",
+          "in_new_site": false
+        },
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    },
+    "posts/p9.html": {
+      "images": [
+        {
+          "id": "feb1f2_4e6710f45e654f108fc584985578a50d",
+          "ext": "jpeg",
+          "in_new_site": false
+        },
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_f38084dffb2d4d06b4e4e86dd4d60802",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_5af4ac3e95b64a3383b71049d6500c0d",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_1753fc6ebcbb4ef28b6fb6d415bc7431",
+          "ext": "jpg",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    },
+    "projects.html": {
+      "images": [
+        {
+          "id": "11062b_4b7c9a8e48334d5aad2fd274fddba3bc",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_b916d4c6ea264aa29b165c319a7d82a9",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_dfa023b2b08641a58ed2d47a6f6764c6",
+          "ext": "jpg",
+          "in_new_site": true
+        },
+        {
+          "id": "d6d5ff_72d17de1f1704a508a20fcdbbf6660f4",
+          "ext": "jpg",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    },
+    "projects/c1.html": {
+      "images": [
+        {
+          "id": "d6d5ff_b916d4c6ea264aa29b165c319a7d82a9",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "11062b_4b7c9a8e48334d5aad2fd274fddba3bc",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_5d8b76dd6fdf4d9e81b14e15397808d1f000",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_1645dc5bf4b445f881ea5c3b3bdcc930f000",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_c1476dc597c245c1a74e5a97e036fe7c",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_74f69b7f1fc34dc1a3ef60438a1a8a3b",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_1c4f81684afe48a4a60de373d44a0775",
+          "ext": "jpg",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    },
+    "projects/c2.html": {
+      "images": [
+        {
+          "id": "d6d5ff_b916d4c6ea264aa29b165c319a7d82a9",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "11062b_4b7c9a8e48334d5aad2fd274fddba3bc",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_2c098c862f044003b99e352ef12340eef000",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_a90c9301982348a789f4a44b6e9c4ab7f000",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_0ae4014f77174dbf832872dc94e06f00f000",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_dfbb3a0cd3e941dab0a84ca4427978a8f000",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_169f4c93401b41e7ac10d2e0aa396fe0f000",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_eded7c4b96c24d149e66e3e27002710ff000",
+          "ext": "jpg",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    },
+    "projects/c3.html": {
+      "images": [
+        {
+          "id": "d6d5ff_72d17de1f1704a508a20fcdbbf6660f4",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "11062b_4b7c9a8e48334d5aad2fd274fddba3bc",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_b41d4245596345e780f47cd5d3db2bea",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_b8848062c6134e08810fe7bc880cdc89",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_f7f24eb095244a9690520174df65b53b",
+          "ext": "jpg",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    },
+    "projects/c4.html": {
+      "images": [
+        {
+          "id": "d6d5ff_b916d4c6ea264aa29b165c319a7d82a9",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "11062b_4b7c9a8e48334d5aad2fd274fddba3bc",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_af2ea942dbc2446c8ac308c0116b970c",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_6ed7cec5255c4ab88766f5ba820cd7a0",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_4dc9bebb7c3f45aca8dc2ddd38a08d6b",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_e723410e081a45acae9152f6151499f3",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_484ceda685564df5803f528174f94ed2",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_22353c8606774bb68bf1a00b486c1938",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_368fea558fe14e6eb29a89c2918b401f",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_d24cf0a7a46b4e34a4493c03f2aa4c43",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_34256af7acc5400ba97512a55289b737",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_0c89a9fca9424cb7b967edcecd122ecc",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_d68c43aae1864df8a860a4c991261e54f000",
+          "ext": "jpg",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    },
+    "projects/c5.html": {
+      "images": [
+        {
+          "id": "d6d5ff_dfa023b2b08641a58ed2d47a6f6764c6",
+          "ext": "jpg",
+          "in_new_site": true
+        },
+        {
+          "id": "11062b_4b7c9a8e48334d5aad2fd274fddba3bc",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_dbdba5977e174710b232e01dd10bff88",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_98c0227250ab426b9cea06b15f8ba338",
+          "ext": "jpg",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    },
+    "projects/c6.html": {
+      "images": [
+        {
+          "id": "d6d5ff_b916d4c6ea264aa29b165c319a7d82a9",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "11062b_4b7c9a8e48334d5aad2fd274fddba3bc",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_dfb69496643743f7bacf1e35f47a7c0b",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_41ca5c8fe4fb45a6a93c9c6b5b33b44c",
+          "ext": "jpeg",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    },
+    "projects/c7.html": {
+      "images": [
+        {
+          "id": "d6d5ff_b916d4c6ea264aa29b165c319a7d82a9",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "11062b_4b7c9a8e48334d5aad2fd274fddba3bc",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_d38206870a3d44a1a577e302cacc88c4",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_c8fd5ee60cfb4c62a241125021eec090",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_b2d2ee4d08104596a8f9cf79609aaaab",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_9839787cdc05479caf8b40392ec8a535f000",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_b6725601627d4d82a22786c69cacb63cf000",
+          "ext": "jpg",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    },
+    "recent-performances.html": {
+      "images": [
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_eded7c4b96c24d149e66e3e27002710ff000",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_0ae4014f77174dbf832872dc94e06f00f000",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_a90c9301982348a789f4a44b6e9c4ab7f000",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_2c098c862f044003b99e352ef12340eef000",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_dfbb3a0cd3e941dab0a84ca4427978a8f000",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_169f4c93401b41e7ac10d2e0aa396fe0f000",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_c8fd5ee60cfb4c62a241125021eec090",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_d38206870a3d44a1a577e302cacc88c4",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_b2d2ee4d08104596a8f9cf79609aaaab",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_9839787cdc05479caf8b40392ec8a535f000",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "16180e_b6725601627d4d82a22786c69cacb63cf000",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_0229ffc421544892956ca02985dc823a",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_98c0227250ab426b9cea06b15f8ba338",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_dfa023b2b08641a58ed2d47a6f6764c6",
+          "ext": "jpg",
+          "in_new_site": true
+        }
+      ],
+      "youtube": []
+    },
+    "registration.html": {
+      "images": [
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_49662b598d154cb896b5e8e267deaf8b",
+          "ext": "png",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    },
+    "team-3.html": {
+      "images": [
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_a0294cd1f7184acaa898f7834940571e",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "fe6779_6f511451a67745deaec8c389c6fb91e7",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "c843e8_df4f1a8d5d344a249eb5498568229322",
+          "ext": "png",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    },
+    "teammembers.html": {
+      "images": [
+        {
+          "id": "feb1f2_dec2623faf084647926450d9868b31bd",
+          "ext": "png",
+          "in_new_site": false
+        },
+        {
+          "id": "fe6779_6f511451a67745deaec8c389c6fb91e7",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "fe6779_f4083a32fb904bbbab10c0d10aced799",
+          "ext": "png",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_2ea7a9592d674751a9ffb164e27cb51f",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "d6d5ff_a0294cd1f7184acaa898f7834940571e",
+          "ext": "jpg",
+          "in_new_site": false
+        },
+        {
+          "id": "fe6779_dda453e69eed41cd9caa7edad9c3e800",
+          "ext": "jpg",
+          "in_new_site": false
+        }
+      ],
+      "youtube": []
+    }
+  }
+}
